@@ -1,0 +1,32 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/settings.json
+
+# Logs
+*.log
+
+# Node
+node_modules/
+
+# Java
+*.class
+*.jar
+target/
+bin/
+
+# IntelliJ
+.idea/
+
+# Uploads
+backend/uploads/*
+
+# Environment
+.env
+application-local.properties
+
+# Build
+dist/
+build/
